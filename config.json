@@ -1,0 +1,42 @@
+{
+  "bot": {
+    "token": "",
+    "clientId": "1174817963115814912",
+    "prefix": "!"
+  },
+  "attendance": {
+    "confirmationTimeMinutes": 120,
+    "confirmationWindowMinutes": 25,
+    "minimumConfirmationWindow": 15
+  },
+  "channels": {
+    "attendanceChannel": "1422354296174809111",
+    "logsChannel": "1422354296174809112",
+    "requestsChannel": "1423627169980092557",
+    "dashboardChannel": "1422354296174809111"
+  },
+  "roles": {
+    "adminRole": "1422388736758648935",
+    "managerRole": "1422388702226944141"
+  },
+  "messages": {
+    "loginSuccess": "✅ تم تسجيل دخولك بنجاح!",
+    "logoutSuccess": "👋 تم تسجيل خروجك بنجاح!",
+    "alreadyLoggedIn": "⚠️ أنت مسجل دخول بالفعل!",
+    "notLoggedIn": "⚠️ أنت لست مسجل دخول!",
+    "confirmationRequest": "⏰ مرت ساعتان! هل أنت موجود؟ لديك 15-25 دقيقة للتأكيد",
+    "autoLogout": "❌ تم تسجيل خروجك تلقائياً بسبب عدم تأكيد الحضور",
+    "confirmationSuccess": "✅ تم تأكيد حضورك بنجاح!"
+  },
+  "colors": {
+    "success": "#00ff00",
+    "error": "#ff0000",
+    "warning": "#ffaa00",
+    "info": "#0099ff",
+    "primary": "#5865F2"
+  },
+  "database": {
+    "type": "json",
+    "path": "./data/attendance.json"
+  }
+}

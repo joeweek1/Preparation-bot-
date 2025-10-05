@@ -1,0 +1,28 @@
+{
+  "name": "discord-attendance-bot",
+  "version": "1.0.0",
+  "description": "بوت Discord لإدارة الحضور والانصراف مع نظام التأكيد التلقائي",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "attendance",
+    "management"
+  ],
+  "author": "joe",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.9.0"
+  }
+}
